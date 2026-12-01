@@ -125,7 +125,7 @@ Read more in **[ARCHITECTURE.md](ARCHITECTURE.md)**.
 
 Built by **Gaurav Bansal**, founder of [Slackroid](https://slackroid.com), Delhi, India.
 
-[Portfolio](https://gauravbansal.slackroid.com/) · [GitHub](https://github.com/gaurav9968) · Related project: [Slackroid Marketplace](https://github.com/gaurav9968/slackroid-marketplace)
+[Portfolio](https://gauravbansal.slackroid.com/) · [GitHub](https://github.com/gaurav9968) · Related projects: [Slackroid Marketplace](https://github.com/gaurav9968/slackroid-marketplace) · [Slackroid Tools](https://github.com/gaurav9968/slackroid-tools)
 
 ## License
 
